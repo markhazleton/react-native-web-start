@@ -95,7 +95,7 @@
     "@babel/core": "^7.29.7",
     "@babel/runtime": "^8.0.7",
     "@eslint/js": "^10.0.1",
-    "@react-native-community/cli": "^20.2.0",
+    "@react-native-community/cli": "^21.1.1",
     "@react-native/babel-preset": "^0.88.1",
     "@react-native/jest-preset": "^0.88.1",
     "@react-native/metro-config": "^0.88.1",
